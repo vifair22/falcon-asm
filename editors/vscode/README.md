@@ -195,5 +195,5 @@ mapped there.
 
 ## License
 
-GPL-3.0-or-later, the same as the rest of falcon-asm. `npm run package`
+MIT, the same as the rest of falcon-asm. `npm run package`
 copies the repository's `LICENSE` into this directory for the `.vsix`.

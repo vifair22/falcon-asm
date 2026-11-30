@@ -4,7 +4,7 @@
   "description": "GAS (AT&T) x86 assembly support backed by the falcon-asm language server: hover, diagnostics and semantic highlighting, plus inline asm in C and C++.",
   "version": "0.3.0",
   "publisher": "vifair22",
-  "license": "GPL-3.0-or-later",
+  "license": "MIT",
   "private": true,
   "repository": {
     "type": "git",

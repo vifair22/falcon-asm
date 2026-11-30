@@ -284,4 +284,4 @@ committed, so a normal build needs neither upstream. To regenerate, see
 
 ## License
 
-GPL-3.0-or-later. See `LICENSE`. Third-party data attribution in `NOTICE`.
+MIT. See `LICENSE`. Third-party data attribution in `NOTICE`.

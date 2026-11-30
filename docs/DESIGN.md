@@ -1017,7 +1017,7 @@ Item 61 (latency/throughput/uop hover) is declined. uops.info is the only
 measured source of that breadth, and neither the site, its XML download
 page nor the paper states a licence for the data (the paper carries the
 ACM "not for redistribution" notice), so derived tables cannot be shipped
-in a GPL project. A hand-written table was considered and rejected: the
+in falcon-asm. A hand-written table was considered and rejected: the
 numbers would be unverifiable recollection rather than measurement, and a
 hover that is confidently wrong about latency is worse than none. The rule
 docs above cite their sources in prose instead. Revisit if uops.info (or
